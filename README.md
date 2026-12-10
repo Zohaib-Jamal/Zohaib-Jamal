@@ -23,8 +23,8 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zohaib-Jamal/Zohaib-Jamal/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zohaib-Jamal/Zohaib-Jamal/output/github-snake.svg" />
-    <img alt="github contribution snake" src="https://raw.githubusercontent.com/Zohaib-Jamal/Zohaib-Jamal/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zohaib-Jamal/Zohaib-Jamal/pacman-output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zohaib-Jamal/Zohaib-Jamal/pacman-output/pacman-contribution-graph.svg" />
+    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Zohaib-Jamal/Zohaib-Jamal/pacman-output/pacman-contribution-graph-dark.svg" />
   </picture>
 </div>
